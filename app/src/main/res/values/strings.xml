@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ALITA AI</string>
+    <string name="acc_desc">ALITA ke liye accessibility service. Apps chalane ka kaam agle stage mein isi se hoga.</string>
+</resources>
